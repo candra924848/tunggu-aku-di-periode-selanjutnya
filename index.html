@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tunggu Aku di Periode Selanjutnya — Novel oleh Chandra Purna Irawan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400;1,600&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fbf5ee; --surface:#f3e8dc; --ink:#2a1f33; --muted:#6b5a70; --accent:#b5483a; --gold:#a8742a; --line:#d8c5b4;
+  --hero1:#241d52; --hero2:#7a3b6e; --hero3:#ef7b5c; --hero-ink:#fff3d6;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --bg:#110e24; --surface:#1b1634; --ink:#f4e9d8; --muted:#b7a9c4; --accent:#ef8a6c; --gold:#f6c67a; --line:#3a2f58;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#110e24; --surface:#1b1634; --ink:#f4e9d8; --muted:#b7a9c4; --accent:#ef8a6c; --gold:#f6c67a; --line:#3a2f58;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Crimson Text",Georgia,"Times New Roman",serif;font-size:1.2rem;line-height:1.65}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+.hero{background:linear-gradient(180deg,var(--hero1) 0%,var(--hero2) 62%,var(--hero3) 100%);color:var(--hero-ink);padding:clamp(2.5rem,7vw,5rem) 1.5rem 0;overflow:hidden}
+.hero-in{max-width:1040px;margin:0 auto;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:end}
+.hero h1{font-style:italic;font-weight:600;font-size:clamp(2.6rem,7.2vw,5.2rem);line-height:1.02;margin:0 0 1.1rem;letter-spacing:-.01em}
+.hero p.tag{font-style:italic;font-size:1.3rem;max-width:30ch;margin:0 0 1.6rem;opacity:.92}
+.by{font-family:Poppins,system-ui,sans-serif;font-weight:300;font-size:.95rem;letter-spacing:.02em;margin:0 0 2rem}
+.by b{font-weight:400}
+.btn{display:inline-block;font-family:Poppins,system-ui,sans-serif;font-size:.95rem;text-decoration:none;background:var(--hero-ink);color:#2a1f33;padding:.8rem 1.4rem;border-radius:999px;margin-bottom:3rem}
+.btn:hover{background:#fff}
+.cover{display:block;width:min(100%,340px);height:auto;justify-self:center;margin-bottom:-2px;border-radius:6px 6px 0 0;box-shadow:0 -10px 50px rgba(0,0,0,.35)}
+.sun{animation:rise 2.4s ease-out both}
+@keyframes rise{from{transform:translateY(46px);opacity:.2}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){.sun{animation:none}html{scroll-behavior:auto}}
+
+main{max-width:720px;margin:0 auto;padding:0 1.5rem}
+section{padding:3.5rem 0 1rem}
+h2{font-style:italic;font-weight:600;font-size:clamp(1.9rem,4.5vw,2.6rem);line-height:1.15;margin:0 0 1rem;color:var(--ink)}
+.syn p{margin:0 0 1.1rem}
+.syn p:first-child::first-letter{font-size:3.4rem;float:left;line-height:.9;padding:.3rem .5rem 0 0;color:var(--accent);font-weight:600}
+
+.road{list-style:none;margin:1.5rem 0 0;padding:0 0 0 2.4rem;position:relative}
+.road::before{content:"";position:absolute;left:.7rem;top:.4rem;bottom:.4rem;border-left:3px dashed var(--gold);opacity:.7}
+.road li{position:relative;padding:.35rem 0}
+.road li::before{content:"";position:absolute;left:-2.05rem;top:1.05rem;width:.8rem;height:.8rem;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--bg)}
+.road span{font-family:Poppins,system-ui,sans-serif;font-size:.8rem;color:var(--muted);margin-right:.6rem}
+.road em{font-weight:600;font-size:1.25rem}
+.road .more{opacity:.85}
+
+.about{background:var(--surface);border-radius:14px;padding:1.6rem 1.7rem;margin:3rem 0 0}
+.about h2{font-size:1.6rem;margin-bottom:.4rem}
+.about p{margin:0;color:var(--muted)}
+footer{max-width:720px;margin:0 auto;padding:3rem 1.5rem 3.5rem;text-align:center;color:var(--muted);font-style:italic}
+
+@media (max-width:760px){
+  .hero-in{grid-template-columns:1fr;gap:1.5rem}
+  .cover{order:-1;width:min(70%,260px)}
+  .hero p.tag{max-width:none}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-in">
+    <div>
+      <h1>Tunggu Aku di Periode Selanjutnya</h1>
+      <p class="tag">Tentang kerja keras, kehilangan, dan janji yang menunggu waktunya.</p>
+      <p class="by">Novel oleh <b>Chandra Purna Irawan</b></p>
+      <a class="btn" href="#bab">Lihat daftar bab</a>
+    </div>
+    <svg class="cover" viewBox="0 0 300 420" role="img" aria-label="Sampul novel: siluet pengemudi ojol melintas di jalan kota saat senja">
+      <defs>
+        <linearGradient id="sk" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#0f1535"/><stop offset=".4" stop-color="#2b2158"/>
+          <stop offset=".66" stop-color="#7a3b6e"/><stop offset=".82" stop-color="#e0675a"/><stop offset="1" stop-color="#f5a65b"/>
+        </linearGradient>
+      </defs>
+      <rect width="300" height="420" fill="url(#sk)"/>
+      <g fill="#ffe2a8">
+        <circle cx="40" cy="30" r="1"/><circle cx="90" cy="70" r="1.2"/><circle cx="170" cy="22" r="1"/><circle cx="240" cy="60" r="1.3"/><circle cx="270" cy="20" r="1"/><circle cx="130" cy="110" r="1"/>
+      </g>
+      <g fill="#ffd0c0" opacity=".28"><circle cx="60" cy="210" r="16"/><circle cx="82" cy="206" r="20"/><circle cx="104" cy="212" r="15"/><circle cx="220" cy="190" r="18"/><circle cx="244" cy="186" r="22"/><circle cx="268" cy="194" r="15"/></g>
+      <g class="sun"><circle cx="150" cy="300" r="70" fill="#ffd48a" opacity=".16"/><circle cx="150" cy="300" r="40" fill="#ffe2a8"/></g>
+      <path fill="#5a2f5e" d="M0 340V300h22v-14h18v30h20v-44h18v44h22v-24h20v34h24v-50h20v50h22v-30h18v36h26v-20h20v36h30v28z"/>
+      <path fill="#2a1740" d="M0 350V322h28v-18h24v36h24v-26h26v30h26v-40h22v40h28v-22h24v30h30v-18h18v28z"/>
+      <rect y="350" width="300" height="70" fill="#150d26"/>
+      <path d="M0 384h300" stroke="#f5c26b" stroke-width="2" stroke-dasharray="14 12"/>
+      <g fill="none" stroke="#0b0617" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="108" cy="372" r="19"/><circle cx="196" cy="372" r="19"/>
+        <path d="M108 372l30-20h34l24 20M178 330l18 42M170 332h12"/>
+      </g>
+      <g fill="#0b0617">
+        <rect x="120" y="344" width="52" height="9" rx="4"/><path d="M134 346h36l4 14-22 10-16-8z"/>
+        <circle cx="147" cy="318" r="8"/><rect x="114" y="326" width="22" height="20" rx="2"/>
+      </g>
+      <path d="M138 346l6-24 26 6M130 348l22-20" stroke="#0b0617" stroke-width="5" stroke-linecap="round" fill="none"/>
+      <circle cx="200" cy="350" r="2.4" fill="#f5c26b"/>
+    </svg>
+  </div>
+</header>
+
+<main>
+  <section class="syn" aria-labelledby="sinopsis">
+    <h2 id="sinopsis">Sinopsis</h2>
+    <p>Awan Pratama tidak punya cita-cita. Ia hanya iseng mendaftar ke universitas impian, dan tanpa disangka, ia lolos.</p>
+    <p>Sejak hari pertama kuliah, Awan sadar satu hal: ia butuh uang, dan ia belum punya laptop. Dari cafe, rumah makan, hingga gudang, ia bekerja sambil kuliah, mencari pengalaman, dan perlahan memperbaiki nilainya. Di semester akhir, ia menjadi pengemudi ojol.</p>
+    <p>Di tengah skripsi, ia mengenal Lena, perempuan yang jarang mau diajak bertemu dan menyimpan kenangan tentang seseorang yang telah tiada. Awan terus bertanya: apakah ia pacar, atau hanya tempat singgah? Sementara itu, sahabat lamanya, Yasa, masih menyimpan janji untuk berfoto bersama memegang ijazah.</p>
+  </section>
+
+  <section id="bab" aria-labelledby="daftar">
+    <h2 id="daftar">Daftar bab</h2>
+    <ol class="road">
+      <li><span>1</span><em>Iseng yang Kebablasan</em></li>
+      <li><span>2</span><em>Dompet Tipis, Laptop Tak Ada</em></li>
+      <li><span>3</span><em>Dari Cafe ke Gudang</em></li>
+      <li><span>4</span><em>Ojol, dan Surat yang Tak Diharapkan</em></li>
+      <li><span>5</span><em>Lena</em></li>
+      <li><span>6</span><em>Telepon Tengah Malam</em></li>
+      <li><span>7</span><em>Es Teh dan Nasihat Adik Sepupu</em></li>
+      <li><span>8</span><em>Foto Berempat</em></li>
+      <li><span>9</span><em>Debu di Dalam Helm</em></li>
+      <li><span>10</span><em>Helm Pecah, Sandal Rusak</em></li>
+      <li><span>11</span><em>Lama Tak Bersua</em></li>
+      <li><span>12</span><em>Yasa dan Ijazah SMA</em></li>
+      <li><span>13</span><em>Sidang Lebih Dulu</em></li>
+      <li><span>14</span><em>Undangan yang Tak Terjawab</em></li>
+      <li><span>15</span><em>Kangen</em></li>
+      <li><span>16</span><em>Bioskop dan Dua Boneka</em></li>
+      <li class="more"><span>…</span><em>Bersambung</em></li>
+    </ol>
+  </section>
+
+  <aside class="about" aria-labelledby="penulis">
+    <h2 id="penulis">Tentang penulis</h2>
+    <p>Chandra Purna Irawan adalah penulis novel “Tunggu Aku di Periode Selanjutnya”.</p>
+  </aside>
+</main>
+
+<footer>Bagian pertama. Kelanjutan kisah Awan menyusul.</footer>
+</body>
+</html>
