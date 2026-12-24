@@ -83,7 +83,7 @@ footer{text-align:center;padding:2.5rem 1.5rem 3rem;color:var(--muted);font-size
     <div>
       <h1>Tunggu Aku di Periode Selanjutnya</h1>
       <p>Tentang kerja keras, kehilangan, dan janji yang menunggu waktunya.</p>
-      <div class="by">Sebuah novel oleh <b>Chandra Purna Irawan</b></div>
+      <div class="by">Sebuah novel oleh <b>Akimitsu <b>Chandra Purna Irawan</b></div>
       <div class="btns"><a class="btn p" href="#prolog">Baca prolog</a><a class="btn" href="#sinopsis">Lihat sinopsis</a></div>
     </div>
     <svg class="cover" viewBox="0 0 300 420" role="img" aria-label="Sampul novel: siluet pengemudi ojol melintas di jalan kota saat senja">
