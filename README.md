@@ -5,7 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Tunggu Aku di Periode Selanjutnya — Novel oleh Chandra Purna Irawan</title>
 <meta name="description" content="Situs pengantar novel Indonesia “Tunggu Aku di Periode Selanjutnya” karya Chandra Purna Irawan: prolog, sinopsis, tokoh, kutipan, dan daftar bab. Kisah mahasiswa yang kuliah sambil bekerja, tentang kehilangan, persahabatan, dan janji.">
+<meta name="author" content="Chandra Purna Irawan">
 <meta name="theme-color" content="#1c1747">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:title" content="Tunggu Aku di Periode Selanjutnya — Novel oleh Chandra Purna Irawan">
+<meta property="og:description" content="Tentang kerja keras, kehilangan, dan janji yang menunggu waktunya. Prolog, sinopsis, tokoh, kutipan, dan daftar bab.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%231c1747'/%3E%3Cstop offset='.65' stop-color='%237a3b6e'/%3E%3Cstop offset='1' stop-color='%23ef7b5c'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Ccircle cx='32' cy='40' r='13' fill='%23ffe2a8'/%3E%3Crect y='44' width='64' height='20' fill='%23150d26'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400;1,600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
@@ -363,7 +369,6 @@ footer{text-align:center;padding:2.5rem 1.5rem 3rem;color:var(--muted);font-size
   const root = document.documentElement;
   root.classList.add("js");
 
-  // Toggle tema gelap/terang dengan fallback aman jika storage diblokir
   const btn = document.getElementById("themeToggle");
   const media = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
   const storage = (() => {
@@ -409,7 +414,6 @@ footer{text-align:center;padding:2.5rem 1.5rem 3rem;color:var(--muted);font-size
     else if (media.addListener) media.addListener(onChange);
   }
 
-  // Animasi reveal dengan fallback agar tidak ada bagian yang tertahan invisible
   const els = Array.from(document.querySelectorAll(".rv"));
   const reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (reduced || !("IntersectionObserver" in window)) {
