@@ -1,0 +1,8 @@
+{
+  "name": "Tunggu Aku di Periode Selanjutnya",
+  "description": "Situs pengantar novel Indonesia “Tunggu Aku di Periode Selanjutnya” karya Chandra Purna Irawan: prolog, sinopsis, tokoh, kutipan, dan daftar bab.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
